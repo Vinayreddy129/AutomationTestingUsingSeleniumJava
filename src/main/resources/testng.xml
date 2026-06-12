@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Login Page Test Suite">
+    <test name="Login Page Functional Tests">
+        <classes>
+            <class name="tests.LoginPageTest">
+                <methods>
+                    <include name="testSuccessfulLogin"/>
+                    <include name="testLoginPageElementsDisplay"/>
+                    <include name="testInvalidEmailFormat"/>
+                    <include name="testEmptyEmailField"/>
+                    <include name="testEmptyPasswordField"/>
+                    <include name="testBothFieldsEmpty"/>
+                    <include name="testIncorrectPassword"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Login Page Security Tests">
+        <classes>
+            <class name="tests.LoginPageTest">
+                <methods>
+                    <include name="testPasswordMasking"/>
+                    <include name="testPasswordVisibilityToggle"/>
+                    <include name="testHTTPSConnection"/>
+                    <include name="testSQLInjectionPrevention"/>
+                    <include name="testXSSPrevention"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Login Page UI Tests">
+        <classes>
+            <class name="tests.LoginPageTest">
+                <methods>
+                    <include name="testEmailFieldInput"/>
+                    <include name="testRememberMeCheckbox"/>
+                    <include name="testForgotPasswordNavigation"/>
+                    <include name="testSignUpNavigation"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
