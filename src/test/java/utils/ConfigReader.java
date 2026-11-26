@@ -12,6 +12,7 @@ public class ConfigReader {
             FileInputStream file = new FileInputStream(filePath);
             properties = new Properties();
             properties.load(file);
+            System.out.println(file);
         } catch (Exception e) {
             e.printStackTrace();
         }

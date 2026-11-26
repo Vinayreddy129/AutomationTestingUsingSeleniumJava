@@ -30,11 +30,6 @@ public class LoginPageTest extends BaseTest {
         // Wait for navigation
         loginPage.waitForLoadingToComplete();
 
-        // Assert
-//        String currentUrl = driver.getCurrentUrl();
-//        Assert.assertTrue(currentUrl.contains("/dashboard"),
-//                "User should be redirected to dashboard");
-
         // Verify welcome message
         String pageTitle = driver.getTitle();
         Assert.assertEquals(pageTitle, "Swag Labs",

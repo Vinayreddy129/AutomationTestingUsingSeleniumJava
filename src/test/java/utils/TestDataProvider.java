@@ -17,7 +17,7 @@ public class TestDataProvider {
     @DataProvider(name = "invalidEmailData")
     public static Object[][] getInvalidEmailData() {
         return new Object[][] {
-                { "invalidemail", "Password@123" },
+                { "invalidemail", "Password@123" }, // invalid email
                 { "user@", "Password@123" },
                 { "user@domain", "Password@123" },
                 { "user domain@example.com", "Password@123" }

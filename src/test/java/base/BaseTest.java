@@ -8,7 +8,6 @@ import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import utils.ConfigReader;
 import java.time.Duration;
-import java.util.logging.LogManager;
 
 public class BaseTest {
     protected WebDriver driver;
