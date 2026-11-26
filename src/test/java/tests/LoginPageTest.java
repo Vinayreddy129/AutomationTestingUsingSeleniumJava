@@ -43,7 +43,7 @@ public class LoginPageTest extends BaseTest {
 
     @Test(description = "Test login page elements are displayed")
     public void testLoginPageElementsDisplay() {
-        // Assert
+
         Assert.assertTrue(loginPage.isLoginButtonEnabled(),
                 "Login button should be enabled");
         Assert.assertNotNull(loginPage.getErrorMessage(),
